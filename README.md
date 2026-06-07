@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 👨‍💻 I’m currently working on  <br>AI & ML-based real-world applications, hackathon projects, and full-stack solutions.<br><br>🤝 I’m looking to collaborate on  <br>AI/ML projects, data science, cybersecurity, and hackathons.<br><br>🧠 I’m looking for help with  <br>Advanced MLOps, model deployment, and scalable system design.<br><br>🌱 I’m currently learning  <br>Deep Learning, Computer Vision, FastAPI, Cloud, and MLOps.<br><br>💬 Ask me about  <br>Python, Machine Learning, Data Science, AI, Flask, Git, and Hackathons.<br><br>⚡ Fun fact  <br>I love turning real-world problems into AI-powered solutions 🚀<br>
 
 
